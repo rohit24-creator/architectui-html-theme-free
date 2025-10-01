@@ -1,6 +1,20 @@
-// Maps Implementation with Multiple Examples
+// Maps Implementation with Multiple Examples - Vanilla JS
 
-$(document).ready(() => {
+// Vanilla JS Utilities
+const $ = {
+    select: (selector) => document.querySelector(selector),
+    selectAll: (selector) => document.querySelectorAll(selector),
+    
+    ready: (callback) => {
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', callback);
+        } else {
+            callback();
+        }
+    }
+};
+
+$.ready(() => {
 
     // MapBox-Style Satellite Map Fallback (no external API needed)
     if (document.getElementById("map")) {

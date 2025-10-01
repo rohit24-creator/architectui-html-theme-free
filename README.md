@@ -1,4 +1,4 @@
-# ArchitectUI Bootstrap 5 jQuery/HTML Theme FREE
+# ArchitectUI Bootstrap 5 Vanilla JS/HTML Theme FREE
 ## Made with love by DashboardPack.com
 
 [![npm version](https://img.shields.io/badge/version-4.3.0-blue.svg)](https://github.com/DashboardPack/architectui-html-theme-free)
@@ -84,7 +84,7 @@ This created another folder in the root of your project named build. You'll have
 
 ### **Modern Technology Stack**
 - **Bootstrap 5.3.8** - Latest version with all features
-- **jQuery 3.7.1** - Reliable and performant
+- **Vanilla JavaScript** - Modern ES6+ without jQuery dependency
 - **Chart.js 4.5.0** - Beautiful data visualizations
 - **FontAwesome 7.0.1** - Latest icon library version
 - **SASS 1.92.1** - Modern CSS preprocessing
